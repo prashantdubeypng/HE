@@ -1,0 +1,11 @@
+# Ignore secret environment variables
+.env
+
+# Ignore Google API credentials and generated tokens
+credentials.json
+token.json
+
+# Ignore Python compiled files and cache
+__pycache__/
+*.pyc
+.pytest_cache/
